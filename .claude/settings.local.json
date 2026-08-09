@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//d/Courses/apply/Back-end/laravel/**)",
+      "Bash(composer create-project *)",
+      "Read(//c/Users/Elnouby/AppData/Local/Temp/claude/D--Courses-apply-Back-end-laravel-analytics-lab/392691af-fb08-41ce-afc0-e0acf3a7dd62/scratchpad/**)",
+      "Bash(npm install *)"
+    ]
+  }
+}
